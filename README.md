@@ -1,0 +1,2 @@
+This is an arcade style game where you operate a trash can that you can change between trash and recycle. You then collect falling pieces of trash and are prompted with a fact about waste management if you collect the wrong piece of trash with your active bin. You can go through the "trash-dex" to learn more information about the diffrent kinds of trash that you have collected, and more about their carbon emmissions.
+
